@@ -1,8 +1,7 @@
 # RCIR · Single-View Inverse Rendering with Relighting Consistency
 
 **Enhanced Single-View Image Inverse Rendering via Pre-trained Diffusion and Relighting Consistency**  
-Zhaorui Liu, Lili Wan, Zhizhuo Zhang, Shenghui Wang, and Wanru Xu · October 2026 preprint  
-[English](README.md) · [简体中文](README_zh.md) · [Manuscript](manuscript_v2.pdf)
+
 
 RCIR estimates albedo, roughness, metalness, surface normals, and environment lighting from a single RGB image, an object mask, and a calibrated camera. It fits each view independently and uses ground-truth maps only for quality evaluation.
 
