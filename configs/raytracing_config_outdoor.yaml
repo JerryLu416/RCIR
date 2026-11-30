@@ -1,0 +1,13 @@
+# RCIR task settings for the outdoor DPI illumination checkpoint.
+domain: outdoor
+conditioning:
+  method: rt-ps+
+measurement:
+  operator:
+    name: raytracing
+    illumi_gamma: 2.4
+    illumi_scale: 1.0
+    illumi_normalize: 0.5
+    texture_res: 256
+    spp: 16
+    lr: 0.01

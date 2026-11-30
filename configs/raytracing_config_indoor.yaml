@@ -1,0 +1,13 @@
+# RCIR task settings for the indoor DPI illumination checkpoint.
+domain: indoor
+conditioning:
+  method: rt-ps+
+measurement:
+  operator:
+    name: raytracing
+    illumi_gamma: 6.0
+    illumi_scale: 10.0
+    illumi_normalize: 0.9
+    texture_res: 256
+    spp: 16
+    lr: 0.01

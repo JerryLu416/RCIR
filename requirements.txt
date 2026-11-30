@@ -1,0 +1,9 @@
+# Linux with NVIDIA CUDA. Install the matching CUDA wheels as shown in README.
+torch==2.5.1
+torchvision==0.20.1
+mitsuba==3.6.4
+numpy==1.26.4
+PyYAML==6.0.2
+Pillow==10.4.0
+lpips==0.1.4
+matplotlib==3.9.4

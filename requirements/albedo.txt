@@ -1,0 +1,25 @@
+# Isolated IntrinsicAnything inference environment, Linux x86_64 / Python 3.10.
+# Install torch==2.0.1 and torchvision==0.15.2 from the CUDA 11.8 index first.
+torch==2.0.1
+torchvision==0.15.2
+numpy==1.26.4
+Pillow==9.5.0
+scipy==1.11.4
+imageio==2.9.0
+loguru==0.7.2
+omegaconf==2.1.1
+pytorch-lightning==1.5.2
+torchmetrics==0.6.0
+setuptools==69.5.1
+einops==0.3.0
+kornia==0.6.0
+diffusers==0.12.1
+transformers==4.22.2
+# This Diffusers release imports huggingface_hub.cached_download.
+huggingface-hub==0.23.0
+# ldm.util imports CarveKit, OpenCV and matplotlib when loading the albedo model.
+carvekit-colab==4.1.0
+opencv-python==4.9.0.80
+matplotlib==3.8.2
+clip @ git+https://github.com/openai/CLIP.git@d05afc436d78f1c48dc0dbf8e5980a9d471f35f6
+taming-transformers @ git+https://github.com/CompVis/taming-transformers.git@3ba01b241669f5ade541ce990f7650a3b8f65318

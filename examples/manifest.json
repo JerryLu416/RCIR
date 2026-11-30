@@ -1,0 +1,24 @@
+{
+  "samples": [
+    {
+      "scene": "motorcycle",
+      "view": "view00",
+      "image": "../data/motorcycle/view00/image.png",
+      "mask": "../data/motorcycle/view00/mask.png",
+      "camera": {
+        "width": 512,
+        "height": 512,
+        "fx": 500.0,
+        "fy": 500.0,
+        "cx": 256.0,
+        "cy": 256.0,
+        "camera_to_world": [[1, 0, 0, 0], [0, 1, 0, 0], [0, 0, 1, 0], [0, 0, 0, 1]]
+      },
+      "novel_light": "../data/lights/studio.exr",
+      "prior_albedo": "../data/priors/motorcycle/view00/albedo.png",
+      "prior_normal": "../data/priors/motorcycle/view00/normal.png",
+      "gt_albedo": "../data/motorcycle/view00/gt_albedo.png",
+      "gt_normal": "../data/motorcycle/view00/gt_normal.npy"
+    }
+  ]
+}
